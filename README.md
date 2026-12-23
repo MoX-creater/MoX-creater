@@ -11,6 +11,10 @@ Backend & Systems-Focused Developer — Undergraduate, Class of 2027
 
 ---
 
+<p align="center">
+<img src="./night-desk.svg" width="100%" alt="Pixel art of a developer coding at a desk at night">
+</p>
+
 ## About
 
 Fourth-year undergraduate with a focus on backend development and systems-level engineering. Experienced across the full stack, with particular interest in distributed systems, caching, message-driven architectures, and data engineering.
@@ -44,15 +48,6 @@ Fourth-year undergraduate with a focus on backend development and systems-level 
 <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=white">
 <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white">
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white">
-</p>
-
----
-
-## GitHub Statistics
-
-<p align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=MoX-creater&show_icons=true&theme=default" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MoX-creater&layout=compact" />
 </p>
 
 ---
@@ -121,5 +116,9 @@ Fourth-year undergraduate with a focus on backend development and systems-level 
 - Cleared multiple rounds of Amazon HackOn; reached Round 2 of Adobe UniHackathon
 
 ---
+
+<p align="center">
+<img src="./game-of-life.svg" width="100%" alt="Conway's Game of Life: gliders drifting across a dark grid">
+</p>
 
 <p align="center">Open to backend and full-stack internship opportunities.</p>
