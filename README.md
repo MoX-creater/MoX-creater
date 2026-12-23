@@ -5,6 +5,7 @@ Backend & Systems-Focused Developer — Undergraduate, Class of 2027
 
 <p align="center">
 <a href="https://www.linkedin.com/in/mohit-mahanta-027778290/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white"></a>
+<a href="https://portfolio1-7zp.pages.dev/"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=cloudflarepages&logoColor=white"></a>
 <a href="mailto:mohitk3001@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white"></a>
 </p>
 
@@ -58,14 +59,23 @@ Fourth-year undergraduate with a focus on backend development and systems-level 
 
 ## Featured Projects
 
-**[Olist E-Commerce Analytics Pipeline](https://github.com/MoX-creater/Olist-E-commerce-Analytics-dbt)**
-`Node.js` `PostgreSQL` `dbt` `Express` `React` `Recharts` `GitHub Actions`
+**[High-Concurrency Flash Sale Engine](https://github.com/MoX-creater/Flash-Sale-Concurrency-App)**
+`Spring Boot` `Redis` `PostgreSQL` `RabbitMQ` `Docker`
 
-- End-to-end data engineering pipeline built on the Olist Brazilian e-commerce dataset
-- Ingestion layer in Node.js loads raw CSVs into a Postgres raw schema
-- dbt models transform data through staging → intermediate → marts layers, with docs published as a static site
-- CI-driven transformation: dbt runs via GitHub Actions against hosted Postgres on every change
-- Custom analytics dashboard (Express API + React/Recharts) built after pivoting off Metabase due to free-tier hosting RAM limits
+- Backend for flash sale traffic, designed so stock is never oversold
+- Atomic inventory reservation with Redis Lua scripts, plus per-user rate limiting with Redisson
+- RabbitMQ decouples requests from database writes, with manual acks, bounded retries and a dead-letter queue
+- Idempotent compensation restores stock exactly once when an order fails
+- Concurrency and pipeline tests run against real Postgres, Redis and RabbitMQ through Testcontainers
+
+**[Black-box Timing Leak Detector](https://github.com/MoX-creater/Black-box-timing-leak-detector)** · [Live demo](https://black-box-timing-leak-detector.onrender.com)
+`Node.js` `Express` `Statistics` `SSE` `Docker`
+
+- Checks whether a login or password-reset endpoint reveals that an account exists through response-time differences, without access to its source code
+- Interleaves seeded requests and applies a Mann-Whitney U test, reporting leak, no leak detected (with measured sensitivity) or inconclusive
+- CLI for authorized targets and a web dashboard restricted to built-in vulnerable and fixed demos
+- Benchmarked on those demos: leak flagged in 90/90 vulnerable trials, no false positives in 90 fixed trials (4 inconclusive)
+- Built solo in a four-day hackathon with an AI coding agent (GPT 6 Astra): I set the scope, reviewed each step and verified the results ([workflow log](https://github.com/MoX-creater/Black-box-timing-leak-detector/blob/HEAD/AI_WORKFLOW.md))
 
 **[RAG-Powered Portfolio Chatbot](https://github.com/MoX-creater/Portfolio)**
 `Node.js` `Express` `React` `Google Gemini API` `Firebase/Firestore` `SSE`
@@ -76,13 +86,22 @@ Fourth-year undergraduate with a focus on backend development and systems-level 
 - Custom evaluation harness scoring answers on faithfulness, relevance, and correct refusal on out-of-scope questions
 - Hardened for production with rate limiting and a CORS allowlist
 
-**[High-Concurrency Flash Sale Engine](https://github.com/MoX-creater/Flash-Sale-Concurrency-App)**
-`Spring Boot` `Redis` `PostgreSQL` `RabbitMQ` `Docker`
+**[Olist E-Commerce Analytics Pipeline](https://github.com/MoX-creater/Olist-E-commerce-Analytics-dbt)**
+`Node.js` `PostgreSQL` `dbt` `Express` `React` `Recharts` `GitHub Actions`
 
-- Backend system for flash sale scenarios, built to handle high request volume without overselling
-- Redisson distributed locks for atomic inventory updates
-- Event-driven design with RabbitMQ decoupling request handling from database writes
-- Handled 10,000+ concurrent requests with sub-50ms latency and exactly-once order processing in load testing
+- End-to-end data engineering pipeline built on the Olist Brazilian e-commerce dataset
+- Ingestion layer in Node.js loads raw CSVs into a Postgres raw schema
+- dbt models transform data through staging → intermediate → marts layers, with docs published as a static site
+- CI-driven transformation: dbt runs via GitHub Actions against hosted Postgres on every change
+- Custom analytics dashboard (Express API + React/Recharts) built after pivoting off Metabase due to free-tier hosting RAM limits
+
+**[P2P File Sharing App](https://github.com/MoX-creater/DropLink-P2P-file-sharing)**
+`React` `WebRTC` `Node.js` `Express` `WebSockets`
+
+- Peer-to-peer file transfer tool using WebRTC for direct browser-to-browser transfers
+- WebSocket signaling server to establish connections
+- STUN/ICE for NAT traversal
+- Achieved transfer speeds up to 2-8 MB/s under favorable local conditions
 
 **[Typing Speed Web App](https://github.com/MoX-creater/Typing-Speed-Website)**
 `React` `Node.js` `Express` `Socket.io` `Firebase/Firestore` `Gemini API`
@@ -93,13 +112,13 @@ Fourth-year undergraduate with a focus on backend development and systems-level 
 - Gemini-powered pipeline generating adaptive practice passages and post-session performance summaries
 - Includes auth, leaderboards, and friends system
 
-**[P2P File Sharing App](https://github.com/MoX-creater/DropLink-P2P-file-sharing)**
-`React` `WebRTC` `Node.js` `Express` `WebSockets`
+---
 
-- Peer-to-peer file transfer tool using WebRTC for direct browser-to-browser transfers
-- WebSocket signaling server to establish connections
-- STUN/ICE for NAT traversal
-- Achieved transfer speeds up to 2-8 MB/s under favorable local conditions
+## Achievements
+
+- 700+ DSA problems solved on LeetCode in Java (rating 1700)
+- Semifinalist, Flipkart GRiD 8.0
+- Cleared multiple rounds of Amazon HackOn; reached Round 2 of Adobe UniHackathon
 
 ---
 
